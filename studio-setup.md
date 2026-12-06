@@ -35,7 +35,7 @@
 
 Also: Dirtmonger Instruments Gristleizer ([Dirtmonger](https://dirtmongerinstruments.com/en-us/products/gristleizer)), an analog LFO that drives either a tremolo (VCA) or a bandpass filter (VCF). It does tremolo, auto-wah, pseudo ring mod and "broken" modulation sounds. It's based on Roy Gwinn's 1970s Practical Electronics guitar effects circuit, which Chris Carter built into Throbbing Gristle's Gristleizer
 - Controls: Bias (LFO bias trim, set it for the strongest oscillation and leave it), Depth (blends the effect into the dry signal), Gain (overdrive, added with tips from Gwinn, a little goes a long way), Level (output volume), Speed (LFO rate), Waveshape (square, triangle, ramp up saw, ramp down saw), VCA/VCF switch
-- No footswitch. It has a Klon-style buffer that's always in the signal path, so it has to be powered to pass any signal. For a near-bypass, set Depth and Gain all the way down and Level to match the volume. For truly dry, turn the channel's Aux 3 send down instead
+- Bypass: the on/off switch. Switched off, the signal passes straight through. To keep one channel dry while it's on, turn that channel's Aux 3 send down
 - Power: 9V DC, center negative, 2.1mm barrel, no supply included. Runs on a regulated RadioShack 9V 1500mA adapter with the Adaptaplug M tip, - aligned to TIP. Pedal I/O should be fine on TRS cables (mono jacks), but try TS first if anything sounds off
 
 ## Drums & Percussion
@@ -181,8 +181,7 @@ Lets the Windows 7 desktop running Reaper reach the same DIN-routed synths over 
 ### Aux 3 Notes (Gristleizer → AX1500G → RE-20)
 - Chain: Aux 3 send → Gristleizer → AX1500G → RE-20 → Aux Return 3 (added 2026-12-04). The Gristleizer goes first so the echoes repeat the gristled sound, and it can stack with the AX1500G or stand alone with the AX bypassed
 - The aux send is line level, hotter than the guitar level the pedal expects. Start with Aux 3 sends low and Gain near zero, and check the return for clipping
-- If the Gristleizer is unpowered, the whole Aux 3 return goes silent, since its buffer is always in the path
-- Reamping (below) runs through the Gristleizer too, so take it out of the loop when you don't want it on the print
+- Reamping (below) runs through the Gristleizer too, so switch it off when you don't want it on the print
 - RE-20 OUTPUT A and B go to Aux Return 3 L/R on TS (mono) cables. TRS cables break the RE-20's bypass: with its effect off, the return goes silent
 - RE-20 EFFECT off bypasses the whole pedal, so the AX1500G passes straight through regardless of DIRECT
 - RE-20 DIRECT only matters with the effect on. ON returns the AX1500G's note plus the echoes. OFF returns the echoes only, so the AX1500G's distortion is heard only on the repeats
