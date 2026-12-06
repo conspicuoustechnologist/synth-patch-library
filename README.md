@@ -10,7 +10,7 @@ Complete patch reference for all synthesizers in the studio setup.
 - [**Patch Generator**](index.html) - Random patch combo generator for song inspiration
 
 ### Studio Setup
-- [**Music Setup & Gear**](studio-setup.md) - Complete studio equipment list and configuration
+- [**Music Setup & Gear**](https://www.conspicuoustechnologist.com/studio/) - Complete studio equipment list and configuration, on the conspicuoustechnologist.com studio page
 
 ### Patch Categories
 
